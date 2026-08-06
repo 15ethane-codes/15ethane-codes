@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Ethan
 
-<!--
-**15ethane-codes/15ethane-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student at the University of Virginia.
 
-Here are some ideas to get you started:
+I'm interested in building reliable software systems for modern AI applications. My long-term career direction is AI engineering, while my current focus is developing strong software engineering fundamentals. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+
+ - Software Engineering
+ - Backend Development
+ - Linux Development
+ - Computer Science Fundamentals
+
+## Areas of Interest
+
+ - AI Engineering
+ - Backend Systems
+ - Distributed Systems
+ - Machine Learning
+ - Cloud Computing
+
+## Background
+
+ - Independent research projects exploring machine learning applications
+ - Experience designing software architectures for personal and research projects   
+ - Building strong software engineering fundamentals
