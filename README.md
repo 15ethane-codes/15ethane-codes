@@ -24,3 +24,7 @@ I'm interested in building reliable software systems for modern AI applications.
  - Independent research projects exploring machine learning applications
  - Experience designing software architectures for personal and research projects   
  - Building strong software engineering fundamentals
+
+## Status
+
+Building my engineering foundation at UVA.
